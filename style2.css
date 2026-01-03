@@ -1,0 +1,18 @@
+.category {
+  position: relative;
+}
+
+.category img {
+  width: 100%;
+  height: auto;
+}
+
+.category span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: #7fb33d;
+  color: white;
+  padding: 6px 14px;
+  font-size: 14px;
+}
